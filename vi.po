@@ -132221,7 +132221,7 @@ msgstr "Không Khoan Nhượng"
 
 msgctxt "chapters.description.route"
 msgid "Route Rivales"
-msgstr "Tuyến Tình Địch"
+msgstr "Nhánh Truyện Tình Địch"
 
 msgctxt "chapter.description.summary"
 msgid ""
